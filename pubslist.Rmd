@@ -1,6 +1,6 @@
 # NotYetPrinted
 
--
+Chihoon Lee, Kyoowon Kim and Sungkyu Jung (2027). "Conformalized Projection Intervals for Downstream Functionals of Partially Observed Matrices," accepted for AAAI 2027.
 
 # Published
 
@@ -131,6 +131,8 @@ Sungkyu Jung, Mark Foskey and J. S. Marron (2010), discussion on "Intrinsic shap
 Sungkyu Jung and J. S. Marron (2009). "PCA consistency in High dimension, low sample size context". *The Annals of Statistics* 37, 4104-4130. [(pdf)](http://www.stat.pitt.edu/sungkyu/papers/AOS709.pdf) [(link)](https://projecteuclid.org/euclid.aos/1256303538)
 
 # WorkinProgress
+
+Jaesung Park, Sungkyu Jung and Yvo Pokern. "Complex-Valued One-Factor Model and its Application to ENDOR Spectroscopy," manuscript [(arXiv)](https://arxiv.org/abs/2611.38937)
 
 Minwoo Kim, Yejin Jo and Sungkyu Jung. "dppca: An R Package for Differentially Private Principal Component Analysis," manuscript [(Software)](https://yejinjo0220.github.io/dppca/)
 

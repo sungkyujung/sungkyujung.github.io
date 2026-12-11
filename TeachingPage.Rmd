@@ -6,7 +6,7 @@ title: "Courses"
 
 ## Current courses at Seoul National University
 
-### Fall 2026 
+### Spring 2027 
 
 - Research Methods and Statistics (M2480.002400, co-teaching with Prof. Kwonsang Lee)
 
@@ -18,9 +18,9 @@ title: "Courses"
 
 - Graduate Student Seminar (M1399.000800), Fall 2024, 2025.
 
-- First Year Graduate Student Seminar (M0000.008700), Spring 2024, 2026.
+- First Year Graduate Student Seminar (M0000.008700), Spring 2024, 2026, 2027.
 
-- Research Methods and Statistics (M2480.002400, co-teaching with Prof. Kwonsang Lee), Spring 2023, 2024, 2025. Fall 2026.
+- Research Methods and Statistics (M2480.002400, co-teaching with Prof. Kwonsang Lee), Spring 2023, 2024, 2025, 2027. Fall 2026.
 
 - Advanced Statistical Methods (326.521) Fall 2020.
 

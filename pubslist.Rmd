@@ -1,6 +1,6 @@
 # NotYetPrinted
 
-Chihoon Lee, Kyoowon Kim and Sungkyu Jung (2027). "Conformalized Projection Intervals for Downstream Functionals of Partially Observed Matrices," accepted for AAAI 2027.
+Chihoon Lee, Kyoowon Kim and Sungkyu Jung (2027). "Conformalized Projection Intervals for Downstream Functionals of Partially Observed Matrices," accepted for AAAI 2027. [(arXiv)](https://arxiv.org/abs/2612.17009)
 
 # Published
 

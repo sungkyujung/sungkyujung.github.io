@@ -1,6 +1,14 @@
 # News
 
-2026-12-1.  A conference paper by Chihoon and Kyoowon is accepted for AAAI 2027. In the paper, we build intervals for statistics, computed from a data set with missing entries.
+2026-12-18. I am honored to have been elected a member of the [International Statistical Institute (ISI)](https://www.isi-web.org/).
+
+2026-12-18. I gave an invited talk at the symposium of the Center for Statistical Foundations of AI at POSTECH.
+
+2026-12-01.  Our paper with Chihoon Lee and Kyoowon Kim has been accepted for presentation at AAAI 2027. We develop a conformal inference framework for constructing confidence intervals for functionals of partially observed matrices. [(arXiv)](https://arxiv.org/abs/2612.17009)
+
+2026-12-01. I gave an invited talk at the 2026 RSFAS Summer Research Camp at the Australian National University in Canberra, Australia. I discussed how the geometry of data piling can help explain benign overfitting in high-dimensional classification.
+
+2026-11-25. We held the inaugural Scientific Data Innovation Competition at the Institute for Data Innovation in Science (IDIS), Seoul National University. The competition encouraged students to explore scientific questions using real-world research data from our [DataHub platform](https://datahub.snu.ac.kr/).
 
 2026-11-18. I have been appointed to serve as a Review Board Member for Applied Statistics at the National Research Foundation of Korea (NRF), for a term ending in October 2028.
 

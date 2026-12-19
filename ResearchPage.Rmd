@@ -53,6 +53,8 @@ tmp <- Sys.setlocale("LC_TIME", "C")
 
 ## Honors 
 
+- Elected Member, International Statistical Institute (ISI), Dec. 2026.
+
 - Korea Statistician of the Year Award, Statistics Korea, Aug. 2025.
 
 - Education Award, College of Natural Science, SNU, Mar. 2025.

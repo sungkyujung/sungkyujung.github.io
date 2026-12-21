@@ -8,7 +8,7 @@ params:
 ---
 
 <!--/html_preserve-->
- 
+
 ```{r echo=FALSE, eval = TRUE}
 tmp <- Sys.setlocale("LC_TIME", "C")
 ```
@@ -22,46 +22,46 @@ tmp <- Sys.setlocale("LC_TIME", "C")
 </ul>
 
 
-
 ## Education
 
-- Ph.D. in Statistics, University of North Carolina at Chapel Hill. 2006--2011
+- Ph.D. in Statistics, University of North Carolina at Chapel Hill, 2006–2011
 
-- B.S. in Statistics, Seoul National University. 1999--2003
-
+- B.S. in Statistics, Seoul National University, 1999–2003
 
 ## Academic appointments
 
-* Department of Statistics, Seoul National University 
-     + Professor, 2022--
-     + Associate Professor, 2018--2022.
-     
-* Institute for Data Innovation in Science, Seoul National University
-     + Director, 2024--
-     
-* Department of Statistics, University of Pittsburgh
-     + Associate Professor (tenured), 2017-2018.
-     + Assistant Professor, 2011--2017.
+- Department of Statistics, Seoul National University
+    - Professor, 2022–
+    - Associate Professor, 2018–2022
 
-     
-## Research Interest
+- Institute for Data Innovation in Science, Seoul National University
+    - Director, 2024–
 
-- Modern Multivariate Statistics 
+- Department of Statistics, University of Pittsburgh
+    - Associate Professor (with tenure), 2017–2018
+    - Assistant Professor, 2011–2017
+
+## Research interests
+
+- Modern Multivariate Statistics
+
 - High-dimension, low-sample-size (HDLSS) analysis
-- Statistics for unconventional, non-Euclidean, manifold-valued and/or multi-sourced data 
+
+- Statistics for unconventional, non-Euclidean, manifold-valued and/or multi-sourced data
+
 - Data privacy
 
-## Honors 
+## Honors
 
 - Elected Member, International Statistical Institute (ISI), Dec. 2026.
 
 - Korea Statistician of the Year Award, Statistics Korea, Aug. 2025.
 
-- Education Award, College of Natural Science, SNU, Mar. 2025.
+- Education Award, College of Natural Sciences, SNU, Mar. 2025.
 
-- Research Award, College of Natural Science, SNU, Sep. 2021.
+- Research Award, College of Natural Sciences, SNU, Sep. 2021.
 
-- Excellence in Teaching Award, College of Natural Science, SNU, Sep. 2019.
+- Excellence in Teaching Award, College of Natural Sciences, SNU, Sep. 2019.
 
 - Early Career Development Award, Korean International Statistical Society, 2016.
 
@@ -69,21 +69,21 @@ tmp <- Sys.setlocale("LC_TIME", "C")
 
 - Distinguished Paper Award, International Biometric Society/ENAR, 2011.
 
-- Wassily Hoeffding Award, Statistics and Operations Research, University of North Carolina, 2007
+- Wassily Hoeffding Award, Statistics and Operations Research, University of North Carolina, 2007.
 
 ## Research Grants
 
-- co-I, NRF RS-2026-25607210, "Center for Statistical Foundations of AI" (S&T4AI), 2026-2032. 
+- co-PI, NRF RS-2026-25607210, "Center for Statistical Foundations of AI" (S&T4AI), 2026-2032.
 
-- co-I, NRF RS-2026-25606859, “Integrated Statistical Analysis for non-Euclidean Data", 2026-2030.
+- co-I, NRF RS-2026-25606859, “Integrated Statistical Analysis for non-Euclidean Data”, 2026-2030.
 
-- co-PI, [HK-dir UTFORSK on SCoDa](https://www.uis.no/en/research/statistics-on-complex-data-scoda#/), Norway (UTF-2024/10203), 2025-2028.
+- co-PI, HK-dir UTFORSK (UTF-2024/10203), [Statistics on Complex Data (SCoDA)](https://www.uis.no/en/research/statistics-on-complex-data-scoda#/), 2025–2028. Main partner: Seoul National University.
 
 - PI, NRF Mid-Career Researcher Program (RS-2024-00333399), 2024-2029.
 
-- co-PI, [NRF LAMP project (RS-2023-00301976)](https://snulamp.snu.ac.kr/), 2023-2028. 
+- co-PI, [NRF LAMP project (RS-2023-00301976)](https://snulamp.snu.ac.kr/), 2023-2028.
 
-- co-PI, NRF Basic Research Lab grant (RS-2023-00218231), 2023-2026. 
+- co-PI, NRF Basic Research Lab grant (RS-2023-00218231), 2023-2026.
 
 - co-PI, IITP R&D grant (2022-0-00937), 2022-2024.
 
@@ -91,7 +91,7 @@ tmp <- Sys.setlocale("LC_TIME", "C")
 
 - PI, NRF Mid-Career Researcher Program (2019R1A2C2002256), 2019-2024.
 
-- PI, Internal grant, Seoul National University, 2018-2020.
+- PI, Seoul National University start-up grant, Oct. 2018–Sep. 2020.
 
 - PI, dB-SERC, University of Pittsburgh,  2017-2018.
 
@@ -129,24 +129,24 @@ tmp <- Sys.setlocale("LC_TIME", "C")
 
 ## Selected Service
 
-- Chair, Department of Statistics, Seoul National University, 2026--2028.
+- Chair, Department of Statistics, Seoul National University, 2026–2028
 
-- Review Board (RB) Member, National Research Foundation of Korea (NRF), 2026--2028
+- Review Board (RB) Member, National Research Foundation of Korea (NRF), 2026–2028
 
-- Member of the Steering Committee, AI Institute, SNU, 2025--2027. 
+- Member of the Steering Committee, AI Institute, SNU, 2025–2027
 
-- Member of the 2025 Future Forum on Personal Information, Personal Information Protection Commission of Korea, 2025.
+- Member of the 2025 Future Forum on Personal Information, Personal Information Protection Commission of Korea, 2025
 
-- Director of Academic Affairs, Korean Statistical Society, 2025--2026.
+- Director of Academic Affairs, Korean Statistical Society, 2025–2026
 
-- Associate Chair, Department of Statistics, Seoul National University, 2024--2026.
+- Associate Chair, Department of Statistics, Seoul National University, 2024–2026
 
-- Deputy Director, SNU Center for LAMP Project, 2023--2028.
+- Deputy Director, SNU Center for LAMP Project, 2023–2028
 
-- Associate Editor, Computational Statistics and Data Analysis, 2019--2026
+- Associate Editor, Computational Statistics & Data Analysis, 2019–2026
 
-- Associate Editor, Journal of Nonparametric Statistics, 2017--
+- Associate Editor, Journal of Nonparametric Statistics, 2017–
 
-- Associate Editor, Journal of Korean Statistical Society, 2014-
+- Associate Editor, Journal of the Korean Statistical Society, 2014–
 
-- Graduate Director, Department of Statistics, University of Pittsburgh, 2017--2018.
+- Graduate Director, Department of Statistics, University of Pittsburgh, 2017–2018

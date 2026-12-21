@@ -4,18 +4,16 @@ output: html_document
 ---
 
 
-### Postdoctoral researchers 
+### Postdoctoral researchers
 
-- Dr. [Minwoo Kim](https://sites.google.com/view/mwkim-stat) Mar. 2025 - Dec. 2026.
+- Dr. [Yongjae Kim](https://cherrrycooky.github.io/), postdoctoral researcher, Mar. 2026 –
 
-- Dr. Changjun Lim, Mar. 2025 -- Aug. 2026. 
+- Dr. Jaesung Park, postdoctoral researcher, Sep. 2025 –
 
-- Dr. Jaesung Park. Sep 2025 -- 
+- Dr. [Minwoo Kim](https://sites.google.com/view/mwkim-stat), postdoctoral researcher, Mar. 2025 – Dec. 2026. Incoming postdoctoral researcher at Penn State.
 
-- Dr. [Yongjae Kim](https://cherrrycooky.github.io/). Mar. 2026 --
+### Graduate students
 
-### Graduate students 
- 
 - Kyoowon Kim, Ph.D. student
 
 - Giheon Seong, Ph.D. student
@@ -34,64 +32,64 @@ output: html_document
 
 - Jungmook Kang, Ph.D. student
 
-- Jeongmin Go, Masters student
+- Jeongmin Go, Master’s student
 
-- Gyubum Choi, Masters student
+- Gyubum Choi, Master’s student
 
-- HyeonSeung Kim, Masters student
-
+- HyeonSeung Kim, Master’s student
 
 See my lab [website](https://statlet.github.io) about research activities of these students.
 
+## Former appointments and completed degrees
 
-## Former members 
+- Dr. Changjun Lim, postdoctoral researcher, Mar. 2025 – Aug. 2026
 
-- Jihyun Ryu MS. 2026. SNU. Placement: Back to Samsung Electronics, Inc. 
+- Yongjae Kim, Ph.D., SNU, 2026. “Nonparametric Association Measures for Mixed-Type Data with Multivariate and Conditional Extensions.” Post-doc at my lab.
 
-- Wooyeol Kim, MS. 2026. SNU. Placement: KoDATA.
+- Jihyun Ryu, M.S., SNU, 2026. Back to Samsung Electronics, Inc.
 
-- Yongjae Kim, Ph.D. 2026. SNU "Nonparametric Association Measures for Mixed-Type Data with Multivariate and Conditional Extensions". Post-doc at my lab. 
+- Wooyeol Kim, M.S., SNU, 2026. KoDATA.
 
-- Jaesung Park, Ph.D. 2025. SNU "Sequential Dimension Reduction for Non-Euclidean data and its Strong Consistency", Post-doc at my lab. 
+- Dr. Soyul Han, postdoctoral researcher, Apr. 2024 – Feb. 2025. Professor, Hannam University, Daejeon, Korea.
 
-- DongSun Yoon, MS. 2025. SNU. Advanced to PhD program at University of Michigan.
+- [Minwoo Kim](https://sites.google.com/view/mwkim-stat), Ph.D., SNU, 2025. “Enhancing statistical utility in private multivariate statistics: Focusing on contingency tables and principal component analysis.” First position after graduation: Postdoctoral researcher at SNU.
 
-- Soyul Han, Postdoctoral researcher, April 2024 - Feb. 2025. Professor, Hannam University, Daejeon, Korea.
+- Jaesung Park, Ph.D., SNU, 2025. “Sequential Dimension Reduction for Non-Euclidean data and its Strong Consistency.” Post-doc at my lab.
 
-- [Minwoo Kim](https://sites.google.com/view/mwkim-stat), Ph.D. 2025. SNU. "Enhancing statistical utility in private multivariate statistics: Focusing on contingency tables and principal component analysis", currently a postdoctoral researcher at my lab. 
+- Dongsun Yoon, M.S., SNU, 2025. Advanced to PhD program at University of Michigan.
 
-- Yangha Chung, Postdoctoral researcher, Mar. 2024 - Sep. 2024.
+- Dr. Yangha Chung, postdoctoral researcher, Mar. 2024 – Sep. 2024
 
-- Donghyeok Jo, Ph.D. 2024. SNU. "Advances on Statistical Inferences for Riemannian Manifold-valued Data." Statistician at Samsung SDS.
+- Dr. Seung Woo Kwak, postdoctoral researcher, Sep. 2021 – Feb. 2024. Professor, Sungkonghoe University, Seoul, Korea.
 
-- Sujin Lee, Ph.D. 2024. SNU. "Variable Selection and Inference Strategies for Compositional Regressions." Statistician at LG Energy Solution.
+- Dr. [Kipoong Kim](https://www.statpng.com/), postdoctoral researcher, Mar. 2022 – Feb. 2023, Jul. 2023 – Feb. 2024. Professor, Changwon National University, Changwon, Korea.
 
-- Sangil Han, Ph.D. 2024. SNU. "Advances in supervised and unsupervised dimension reduction." Postdoctoral researcher at Texas A&M University. 
+- Sujin Lee, Ph.D., SNU, 2024. “Variable Selection and Inference Strategies for Compositional Regressions.” Statistician at LG Energy Solution.
 
-- Seung Woo Kwak, Postdoctoral researcher, Sep. 2021 - Feb. 2024. Professor, Sungkonghoe University, Seoul, Korea.
+- Donghyeok Jo, Ph.D., SNU, 2024. “Advances on Statistical Inferences for Riemannian Manifold-valued Data.” Statistician at Samsung SDS.
 
-- [Kipoong Kim](https://www.statpng.com/), Postdoctoral researcher, March 2022 - Feb. 2023, Jul.2023 -- Feb. 2024: Professor, Changwon National University, Changwon, Korea
+- Sangil Han, Ph.D., SNU, 2024. “Advances in supervised and unsupervised dimension reduction.” Postdoctoral researcher at Texas A&M University.
 
-- Taehyun Kim, MS. 2023. SNU. Advanced to PhD program at Columbia University.
+- SeoWon Choi, Ph.D., SNU, 2023. “Dimension Reduction Methods for Multi-source and Manifold-valued Data.” First position after graduation: Postdoctoral researcher at Seoul National University College of Medicine.
 
-- Changjo Yu, MS. 2023. SNU. Placement: LG Electronics.
+- Taehyun Kim, M.S., SNU, 2023. Advanced to PhD program at Columbia University.
 
-- SeoWon Choi, Ph.D. 2023. SNU. "Dimension Reduction Methods for Multi-source and Manifold-valued Data". Postdoctoral researcher at School of Medicine, Seoul National University. 
-- Seungki Hong, MS. 2022. SNU. Placement: Meritz Fire & Marine Insurance Co., Ltd.
+- Changjo Yu, M.S., SNU, 2023. LG Electronics.
 
-- Jongkyeong Kang, Postdoctoral researcher, Sep. 2021 - Feb. 2022. Professor, Kangwon National University, Chunchun, Korea. 
+- Dr. Jongkyeong Kang, postdoctoral researcher, Sep. 2021 – Feb. 2022. Professor, Kangwon National University, Chuncheon, Korea.
 
-- Juhee Son, MS. 2022. SNU. Placement: Meritz Fire & Marine Insurance Co., Ltd.
+- Seungki Hong, M.S., SNU, 2022. Meritz Fire & Marine Insurance Co., Ltd.
 
-- [Woonyoung Chang](https://sites.google.com/andrew.cmu.edu/woonyoungchang/about?authuser=0), MS. 2021. SNU. Advanced to PhD program at Carnegie Mellon University.
+- Juhee Son, M.S., SNU, 2022. Meritz Fire & Marine Insurance Co., Ltd.
 
-- Jae Min Kim, MS. 2020. SNU. Placement: Financial Supervisory Service
+- [Woonyoung Chang](https://sites.google.com/andrew.cmu.edu/woonyoungchang/about?authuser=0), M.S., SNU, 2021. Advanced to PhD program at Carnegie Mellon University.
 
-- Xing Gao. Ph.D. 2020, Pitt. "Covariate-driven factorization by thresholding for multi-block data". Senior Analyst at BNY Mellon. 
+- Xing Gao, Ph.D., Pitt, 2020. “Covariate-driven factorization by thresholding for multi-block data.” Senior Analyst at BNY Mellon.
 
-- Brian Rooks. Ph.D. 2018, Pitt. "Statistical analysis of Random symmetric positive-definite matrices via eigen-decomposition". Strategic Consulting Statistician at Statistics & Data Corporation
+- Jae Min Kim, M.S., SNU, 2020. Financial Supervisory Service
 
-- [Byungwon Kim](https://sites.google.com/view/ns208/home). Ph.D. 2018, Pitt. "Small sphere distributions and related topics in directional statistics". Professor, Kyungpook National University, Daegu, Korea.
+- [Byungwon Kim](https://sites.google.com/view/ns208/home), Ph.D., Pitt, 2018. “Small sphere distributions and related topics in directional statistics.” Professor, Kyungpook National University, Daegu, Korea.
 
-- Sungwon Lee. Ph.D. 2016, Pitt. "Integrative analysis of variation structure in high-dimensional multi-block data". Mathematical statistician, CDER, FDA.
- 
+- Brian Rooks, Ph.D., Pitt, 2018. “Statistical analysis of Random symmetric positive-definite matrices via eigen-decomposition.” Strategic Consulting Statistician at Statistics & Data Corporation
+
+- Sungwon Lee, Ph.D., Pitt, 2016. “Integrative analysis of variation structure in high-dimensional multi-block data.” Mathematical statistician, CDER, FDA.

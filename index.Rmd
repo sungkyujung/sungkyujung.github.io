@@ -34,14 +34,14 @@ knitr::opts_chunk$set(echo = TRUE)
       <p><a class="btn btn-primary btn-lg" href="pubs.html" role="button">Publications</a>
       <a class="btn btn-primary btn-lg" href="TeachingPage.html" role="button">Courses</a>
       <a class="btn btn-primary btn-lg" href="https://statlet.github.io" role="button">Lab</a></p>
-     
-      
-      
+
+
+
     </div>
-    
-    
-    
-    
+
+
+
+
 </div>
 
 
@@ -49,13 +49,13 @@ knitr::opts_chunk$set(echo = TRUE)
 <div class="container">
    <div class="row">
         <div class="col-md-8">
-        	<h2>Brief Biography</h2>
-          	<p> 
-          	I am a Professor and Chair of <a href="https://stat.snu.ac.kr/en/">the Department of Statistics</a> at <a href="http://en.snu.ac.kr/">Seoul National University</a> and the founding director of the <a href="http://idis.snu.ac.kr/">Institute for Data Innovation in Science (IDIS)</a>. Before joining SNU, I spent seven years at the University of Pittsburgh, following my Ph.D. at the University of North Carolina at Chapel Hill. </p>
-          	
-          		<p>My research focuses on statistical theory and methods for non-Euclidean and high-dimensional data, with particular emphasis on the interplay between geometry and statistics. I study estimation, dimension reduction, and inference for data on manifolds and metric spaces, alongside high-dimensional classification and the integration of data from multiple sources. Recent interests include robust statistical methods, reliable prediction, and the statistical foundations of AI. Through interdisciplinary collaborations, I also work on AI for science, connecting statistical methodology with scientific questions and complex scientific data. Another strand of my research concerns data privacy, including differential privacy, synthetic data, and the assessment of their statistical utility and disclosure risks. Across these areas, I aim to develop methods that combine theoretical understanding with practical value for data analysis. </p>
- 
-<p> I have authored two books and coauthored one more, all in Korean: 
+          <h2>Brief Biography</h2>
+            <p>
+            I am a Professor and Chair of <a href="https://stat.snu.ac.kr/en/">the Department of Statistics</a> at <a href="http://en.snu.ac.kr/">Seoul National University</a> and the founding director of the <a href="http://idis.snu.ac.kr/">Institute for Data Innovation in Science (IDIS)</a>. Before joining SNU, I spent seven years at the University of Pittsburgh, following my Ph.D. at the University of North Carolina at Chapel Hill. </p>
+
+              <p>My research focuses on statistical theory and methods for non-Euclidean and high-dimensional data, with particular emphasis on the interplay between geometry and statistics. I study estimation, dimension reduction, and inference for data on manifolds and metric spaces, alongside high-dimensional classification and the integration of data from multiple sources. Recent interests include robust statistical methods, reliable prediction, and the statistical foundations of AI. Through interdisciplinary collaborations, I also work on AI for science, connecting statistical methodology with scientific questions and complex scientific data. Another strand of my research concerns data privacy, including differential privacy, synthetic data, and the assessment of their statistical utility and disclosure risks. Across these areas, I aim to develop methods that combine theoretical understanding with practical value for data analysis. </p>
+
+<p> My <a href="books.html">books in Korean</a>
 
 <a href="books.html#dataliteracy">
   <img src="pictures/dataliteracy_bookcover_sm.jpg" alt="book art" height="30"/>
@@ -67,20 +67,20 @@ knitr::opts_chunk$set(echo = TRUE)
   <img src="pictures/FosSM.jpg" alt="book art" height="30"/>
 </a></p>
 
-          	<!--	<p> <a href="http://science.snu.ac.kr/bbs/view.php?board_id=kor_profnews&idx=311&m=4&gul_no=6817&page=1">Interview article at College of Natural Science,Seoul National University (Oct. 10, 2018) in Korean</a></p>  -->
-          		
-          	<!--	<p> <a href="https://www.youtube.com/watch?v=WhlLZix8JPI">유튜브 홍보영상: 서울대 자연대 대학원에서 '연구뭐하지?' 통계학과 정성규 교수 연구실 Aug. 31, 2020) </a></p> -->
-          	 
-         
+            <!--  <p> <a href="http://science.snu.ac.kr/bbs/view.php?board_id=kor_profnews&idx=311&m=4&gul_no=6817&page=1">Interview article at College of Natural Science,Seoul National University (Oct. 10, 2018) in Korean</a></p>  -->
+
+            <!--  <p> <a href="https://www.youtube.com/watch?v=WhlLZix8JPI">유튜브 홍보영상: 서울대 자연대 대학원에서 '연구뭐하지?' 통계학과 정성규 교수 연구실 Aug. 31, 2020) </a></p> -->
 
 
-          		
-     <!--   <p> - Last updated: `r tmp<-Sys.setlocale("LC_TIME", "C")` `r format(Sys.Date(), "%B %d, %Y")`</p>  	-->
-			  </div>
+
+
+
+     <!--   <p> - Last updated: `r tmp<-Sys.setlocale("LC_TIME", "C")` `r format(Sys.Date(), "%B %d, %Y")`</p>    -->
+        </div>
 
         <div class="col-md-4">
-   			</div>
-		</div>
+         </div>
+    </div>
 </div>
 <!--/html_preserve-->
 
@@ -92,22 +92,12 @@ knitr::opts_chunk$set(echo = TRUE)
 ### Recent News [(More news)](news.html)
 
 ```{r, results='asis', echo=FALSE, comment=FALSE}
-a = readLines("newslist.Rmd", n = -1)
-n = length(a)
-nullid = rep(1,n)
-for(i in 1:n){if(identical("", a[i])){nullid[i] = 0}}
-a = a[nullid == TRUE] 
-n = length(a)
-k = n
-for(i in 1:n){if(identical("# BadNews", a[i])){k = i;break;}}
-k = min(n,5)
-for (i in 2:(k-1)) { 
-  cat(paste(" - ", sep = "", a[i]))
-  cat("\n\n")
-}
+recent <- readLines("newslist.Rmd",warn=FALSE,encoding="UTF-8")
+recent <- head(grep("^[0-9]{4}-",recent[seq_len(match("# BadNews",recent)-1L)],value=TRUE),3L)
+for(item in recent) cat("- ",item,"\n\n",sep="")
 ```
 
-- Last updated: `r tmp<-Sys.setlocale("LC_TIME", "C")` `r format(Sys.Date(), "%B %d, %Y")`        
+- Last updated: `r tmp<-Sys.setlocale("LC_TIME", "C")` `r format(Sys.Date(), "%B %d, %Y")`
 
 </div>
 </div>

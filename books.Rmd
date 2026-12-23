@@ -2,7 +2,15 @@
 title: "Books"
 ---
 
-#### 1. 서울대학교 통계학과, **일반통계학 제3판**, 한빛아카데미, 2025. {#FoS}
+#### 1. 문하은, 박건웅, 신예은, 임채영, 장원, 정성규, **통계적 통찰로 한번에 배우는 통통한 데이터분석**, 박영사, 2027. {#tongtong-data-analysis}
+
+  - Haeun Moon, Gunwoong Park, Yei Eun Shin, Chaeyoung Lim, Won Chang, and Sungkyu Jung, *Data Analysis with Statistical Insight*, Parkyoungsa, 2027.
+
+  - The official textbook for the introductory data analysis course at Seoul National University’s Institute for Data Innovation in Science (IDIS). It uses Korean datasets, including KBO salaries and Seoul apartment transactions, to teach visualization, modeling, statistical inference, and pattern discovery, with examples in R and Python.
+  - Official publication date: January 10, 2027. ISBN 979-11-442-0117-0. [Publisher](https://www.pybook.co.kr/books/23915) · [Kyobo Book Centre](https://product.kyobobook.co.kr/detail/S000222251577).
+  - <img src="https://www.pybook.co.kr/_next/image?q=75&amp;url=https%3A%2F%2Fpys-renewal-project-files.s3.ap-northeast-2.amazonaws.com%2Fbook-images%2Fc032b0de-6d30-452c-986e-7c5f5c28ce0a_W06270_%5BBEN%5D+%ED%86%B5%EA%B3%84%EC%A0%81+%ED%86%B5%EC%B0%B0%EB%A1%9C+%ED%95%9C%EB%B2%88%EC%97%90+%EB%B0%B0%EC%9A%B0%EB%8A%94+%ED%86%B5%ED%86%B5%ED%95%9C+%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D%28%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%29_%ED%91%9C%EC%A7%80171x244+%EC%95%9E.jpg&amp;w=1920" alt="통계적 통찰로 한번에 배우는 통통한 데이터분석 표지" width="165" loading="lazy" style="max-width:100%;height:auto;vertical-align:middle;">
+
+#### 2. 서울대학교 통계학과, **일반통계학 제3판**, 한빛아카데미, 2025. {#FoS}
 
   - Department of Statistics, Seoul National University, *Foundations of Statistics, 3rd ed.*, Hanbit Academy, 2025.
   - This book, written in Korean, is the third edition of the classical statistics textbook.
@@ -11,7 +19,7 @@ title: "Books"
 <img src="pictures/9791173400254.jpg" alt="book art" width="400"/>
 
 
-#### 2. 정성규, **비모수통계학 with R**, 자유아카데미, 2022. {#npbook}
+#### 3. 정성규, **비모수통계학 with R**, 자유아카데미, 2022. {#npbook}
 
   - Sungkyu Jung, *Nonparametric Statistics with R*, Free Academy, 2022.
   - This book, written in Korean, is aimed at advanced undergraduate and graduate students who are interested in nonparametric statistics.
@@ -25,7 +33,7 @@ title: "Books"
 
 
 
-#### 3. 정성규, **수학보다 데이터문해력**, EBS북스, 2022. {#dataliteracy}
+#### 4. 정성규, **수학보다 데이터문해력**, EBS북스, 2022. {#dataliteracy}
 
   - Sungkyu Jung, *Data Literacy over Mathematics*, EBS Books, 2022.
   - An easy-to-read popular science book, aiming at general population, ranging from high school students and college students to educators in the fields of statistics, data science and related areas. Written in Korean.

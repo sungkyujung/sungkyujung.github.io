@@ -1,5 +1,7 @@
 # News
 
+2026-12-23. I coauthored a new Korean textbook, *통계적 통찰로 한번에 배우는 통통한 데이터분석*, with colleagues at Seoul National University. Based on our IDIS introductory course, it teaches statistical thinking through real Korean datasets. The book is listed by Parkyoungsa, with an official publication date of January 10, 2027. [Book details](books.html#tongtong-data-analysis) · [Publisher](https://www.pybook.co.kr/books/23915).
+
 2026-12-18. I am honored to have been elected a member of the [International Statistical Institute (ISI)](https://www.isi-web.org/).
 
 2026-12-18. I gave an invited talk at the symposium of the Center for Statistical Foundations of AI at POSTECH.
